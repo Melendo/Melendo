@@ -48,22 +48,6 @@
     ]
   },
   {
-    "id": "keeperly",
-    "title": "Keeperly",
-    "role": "Aplicación móvil",
-    "stack": [
-      "Java",
-      "Android"
-    ],
-    "description": "Aplicación Android nativa para automatizar finanzas personales. Sincroniza automáticamente los gastos de PayPal Sandbox y permite planificar presupuestos y seguir metas en tiempo real.",
-    "links": [
-      {
-        "label": "Repositorio",
-        "url": "https://github.com/Melendo/Keeperly"
-      }
-    ]
-  },
-  {
     "id": "clublagartos",
     "title": "Web del Club Lagartos",
     "role": "Página web",
@@ -123,23 +107,6 @@
       {
         "label": "Web",
         "url": "https://salnaya.es/"
-      }
-    ]
-  },
-  {
-    "id": "mythicalmingle",
-    "title": "MythicalMingle",
-    "role": "Videojuego web",
-    "stack": [
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
-    "description": "Plataforma web para coleccionar álbumes de cromos virtuales. Los usuarios abren sobres, juegan trivias para ganar monedas e intercambian cromos con amigos.",
-    "links": [
-      {
-        "label": "Repositorio",
-        "url": "https://github.com/Melendo/MythicalMingle"
       }
     ]
   }
