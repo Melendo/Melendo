@@ -7,7 +7,7 @@
 </p>
 
 <p>
-  <samp>Bienvenidos a los presentes! </br> Me considero un apasionado por la informática y la tecnología y aquí se pueden ver la mayoria de mis proyectos y cacharreos que he ido haciendo a lo largo del tiempo. Intentaré mantenerlo actualizado con todo lo nuevo que vaya descubriendo.</samp>
+  <samp>Bienvenidos los curiosos 👋 </br> Soy un entusiasta de la tecnología y un Navaja Suiza, donde me meten me las apaño. Tengo el grado de Ingeniería de Software y me dedico al sector DevOps y AIOPS. Actualmente trabajo desarrollando y desplegando un arnés de IA personalizado para diferentes empresas.</samp>
 </p>
 
 ---
@@ -43,7 +43,7 @@
 <p><samp>ClimbIt es una PWA para la gestión de rocódromos y el registro de sesiones de escalada. Permite a los usuarios seguir su progreso y competir con amigos.</samp></p>
 
 <p><samp>· JavaScript &nbsp;· PWA &nbsp;· SPA &nbsp;· Docker &nbsp;· PostgreSQL</samp></p>
-<a href="https://melendo.dev/projects/climbit/">[<samp>Más información</samp>]</a>
+<a href="https://melendo.dev/projects/climbit/">[<samp>Más información</samp>]</a> &nbsp;&nbsp;<a href="https://github.com/Melendo/ClimbIt">[<samp>Repositorio</samp>]</a>
 <br clear="right" />
 
 ---
@@ -55,31 +55,7 @@
 <p><samp>Bot de música y utilidades para Discord con soporte para YouTube y control de colas. Está modularizado y es fácil de desplegar usando Docker.</samp></p>
 
 <p><samp>· Python &nbsp;· Docker &nbsp;· Discord</samp></p>
-<a href="https://melendo.dev/projects/botmeriendo/">[<samp>Más información</samp>]</a>
-<br clear="right" />
-
----
-
-<p><small><samp>APLICACIÓN MÓVIL</samp></small></p>
-<img align="right" src="data/projects/keeperly/logo_with_corners.svg" width="160" height="160" hspace="15" alt="Keeperly" />
-<h3><strong><samp>KEEPERLY</samp></strong></h3>
-
-<p><samp>Aplicación Android nativa para automatizar finanzas personales. Sincroniza automáticamente los gastos de PayPal Sandbox y permite planificar presupuestos y seguir metas en tiempo real.</samp></p>
-
-<p><samp>· Java &nbsp;· Android</samp></p>
-<a href="https://melendo.dev/projects/keeperly/">[<samp>Más información</samp>]</a>
-<br clear="right" />
-
----
-
-<p><small><samp>PÁGINA WEB</samp></small></p>
-<img align="right" src="data/projects/clublagartos/logo_with_corners.svg" width="160" height="160" hspace="15" alt="Web del Club Lagartos" />
-<h3><strong><samp>WEB DEL CLUB LAGARTOS</samp></strong></h3>
-
-<p><samp>Sitio web oficial del Club Lagartos, plataforma responsiva para centralizar la información de su escuela y equipos de Trail Running y Rally MTB.</samp></p>
-
-<p><samp>· HTML &nbsp;· CSS &nbsp;· JavaScript</samp></p>
-<a href="https://melendo.dev/projects/web-del-club-lagartos/">[<samp>Más información</samp>]</a>
+<a href="https://melendo.dev/projects/botmeriendo/">[<samp>Más información</samp>]</a> &nbsp;&nbsp;<a href="https://github.com/Melendo/BotMeriendo">[<samp>Repositorio</samp>]</a>
 <br clear="right" />
 
 ---
@@ -91,30 +67,6 @@
 <p><samp>Portfolio web personal del fotógrafo PabloDLP. Presenta una galería interactiva y moderna especializada en deportes de alto rendimiento, naturaleza y paisajes.</samp></p>
 
 <p><samp>· HTML &nbsp;· CSS &nbsp;· JavaScript</samp></p>
-<a href="https://melendo.dev/projects/portfolio-de-fotografia-pablodlp/">[<samp>Más información</samp>]</a>
-<br clear="right" />
-
----
-
-<p><small><samp>CARTA WEB </samp></small></p>
-<img align="right" src="data/projects/salnaya/logo_with_corners.svg" width="160" height="160" hspace="15" alt="Salnaya" />
-<h3><strong><samp>SALNAYA</samp></strong></h3>
-
-<p><samp>Menú digital interactivo y responsive con soporte para modo oscuro diseñado para la Cafetería Salnaya.</samp></p>
-
-<p><samp>· HTML &nbsp;· CSS &nbsp;· JavaScript</samp></p>
-<a href="https://melendo.dev/projects/salnaya/">[<samp>Más información</samp>]</a>
-<br clear="right" />
-
----
-
-<p><small><samp>VIDEOJUEGO WEB</samp></small></p>
-<img align="right" src="data/projects/mythicalmingle/logo_with_corners.svg" width="160" height="160" hspace="15" alt="MythicalMingle" />
-<h3><strong><samp>MYTHICALMINGLE</samp></strong></h3>
-
-<p><samp>Plataforma web para coleccionar álbumes de cromos virtuales. Los usuarios abren sobres, juegan trivias para ganar monedas e intercambian cromos con amigos.</samp></p>
-
-<p><samp>· HTML &nbsp;· CSS &nbsp;· JavaScript</samp></p>
-<a href="https://melendo.dev/projects/mythicalmingle/">[<samp>Más información</samp>]</a>
+<a href="https://melendo.dev/projects/portfolio-de-fotografia-pablodlp/">[<samp>Más información</samp>]</a> &nbsp;&nbsp;<a href="https://github.com/Melendo/PabloDLP">[<samp>Repositorio</samp>]</a>
 <br clear="right" />
 

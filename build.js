@@ -74,6 +74,7 @@ async function run() {
 
       const slug = slugify(project.title);
       const url = `https://melendo.dev/projects/${slug}/`;
+      const repoLink = project.links?.find(link => link.label.toLowerCase() === 'repositorio');
       const techStackStr = project.stack.map(tech => `· ${tech}`).join(' &nbsp;');
 
       projectsHtml += `
@@ -86,7 +87,7 @@ ${hasLogo ? `<img align="right" src="data/projects/${projectId}/logo_with_corner
 <p><samp>${project.description}</samp></p>
 
 <p><samp>${techStackStr}</samp></p>
-<a href="${url}">[<samp>Más información</samp>]</a>
+<a href="${url}">[<samp>Más información</samp>]</a>${repoLink ? ` &nbsp;&nbsp;<a href="${repoLink.url}">[<samp>Repositorio</samp>]</a>` : ''}
 <br clear="right" />
 `;
     }

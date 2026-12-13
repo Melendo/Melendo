@@ -2,14 +2,14 @@
   <style>
     .lucide-icon {
       fill: none;
-      stroke: #d2c6a2;
+      stroke: #4493f8;
       stroke-width: 2;
       stroke-linecap: round;
       stroke-linejoin: round;
     }
     @media (prefers-color-scheme: light) {
       .lucide-icon {
-        stroke: #504945;
+        stroke: #0969da;
       }
     }
   </style>
